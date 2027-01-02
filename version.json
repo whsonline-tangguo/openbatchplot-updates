@@ -1,0 +1,8 @@
+{
+    "version":  "0211.033",
+    "date":  "2027-01-02",
+    "size":  493568,
+    "sha256":  "6ae8a0d661bea5c2acf06659318f261b7932eaf5c01459721bef9711fb9bd204",
+    "notes":  "仅保留 AutoCAD 2021 专属版，移除浩辰 CAD 版与浩辰 M 版代码，安装包精简至约 0.5 MB。",
+    "download_url":  "https://gh-proxy.com/https://raw.githubusercontent.com/whsonline-tangguo/openbatchplot-updates/main/OpenBatchPlot-All-Setup.exe"
+}
